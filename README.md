@@ -1,36 +1,111 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Quiz Uygulaması
 
-## Getting Started
+Modern ve interaktif bir quiz uygulaması. Kullanıcılar sorulara cevap verebilir, skorlarını görebilir ve doğru/yanlış cevaplarını inceleyebilir.
 
-First, run the development server:
+## 🚀 Özellikler
 
+- **İnteraktif Quiz**: Çoktan seçmeli sorular ile kullanıcı dostu arayüz
+- **Skor Hesaplama**: Gerçek zamanlı skor takibi ve yüzdelik hesaplama
+- **Cevap İncelemesi**: Test sonunda doğru/yanlış cevapları detaylı inceleme
+- **İlerleme Çubuğu**: Quiz ilerlemesini görsel olarak takip etme
+- **Responsive Tasarım**: Tüm cihazlarda mükemmel görünüm
+- **Modern UI**: Tailwind CSS ile şık ve temiz tasarım
+
+## 🛠️ Teknolojiler
+
+- **Frontend**: Next.js 15 (App Router)
+- **Styling**: Tailwind CSS
+- **Language**: TypeScript
+- **State Management**: React useState
+- **Data**: Statik JSON dosyası
+
+## 📦 Kurulum
+
+1. Projeyi klonlayın:
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+git clone <repository-url>
+cd quiz
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+2. Bağımlılıkları yükleyin:
+```bash
+npm install
+```
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+3. Geliştirme sunucusunu başlatın:
+```bash
+npm run dev
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+4. Tarayıcınızda [http://localhost:3000](http://localhost:3000) adresini açın.
 
-## Learn More
+## 📁 Proje Yapısı
 
-To learn more about Next.js, take a look at the following resources:
+```
+src/
+├── app/                 # Next.js App Router
+│   ├── page.tsx        # Ana sayfa
+│   └── layout.tsx      # Layout bileşeni
+├── components/         # React bileşenleri
+│   └── Quiz.tsx        # Ana quiz bileşeni
+├── data/              # Veri dosyaları
+│   └── questions.json  # Quiz soruları
+└── types/             # TypeScript tip tanımları
+    └── quiz.ts        # Quiz ile ilgili tipler
+```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## 🎯 Kullanım
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+1. Uygulama açıldığında ilk soru görüntülenir
+2. Bir seçeneği işaretleyip "Sonraki" butonuna tıklayın
+3. Tüm soruları cevapladıktan sonra skorunuzu görün
+4. "Cevapları İncele" ile detaylı analiz yapın
+5. "Tekrar Başla" ile yeni bir quiz başlatın
 
-## Deploy on Vercel
+## 📝 Soru Ekleme
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+Yeni sorular eklemek için `src/data/questions.json` dosyasını düzenleyin:
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+```json
+{
+  "id": 11,
+  "question": "Yeni soru metni?",
+  "options": [
+    "Seçenek A",
+    "Seçenek B", 
+    "Seçenek C",
+    "Seçenek D"
+  ],
+  "correctAnswer": 1,
+  "explanation": "Doğru cevabın açıklaması"
+}
+```
+
+## 🎨 Özelleştirme
+
+- **Renkler**: `src/components/Quiz.tsx` dosyasındaki Tailwind CSS sınıflarını düzenleyin
+- **Sorular**: `src/data/questions.json` dosyasını güncelleyin
+- **Stil**: `src/app/globals.css` dosyasında global stiller ekleyin
+
+## 🚀 Deployment
+
+### Vercel (Önerilen)
+
+1. [Vercel](https://vercel.com) hesabınıza giriş yapın
+2. Projeyi import edin
+3. Otomatik deployment başlayacaktır
+
+### Diğer Platformlar
+
+```bash
+npm run build
+npm start
+```
+
+## 🤝 Katkıda Bulunma
+
+1. Fork yapın
+2. Feature branch oluşturun (`git checkout -b feature/amazing-feature`)
+3. Commit yapın (`git commit -m 'Add some amazing feature'`)
+4. Push yapın (`git push origin feature/amazing-feature`)
+5. Pull Request açın

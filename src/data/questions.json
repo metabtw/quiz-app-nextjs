@@ -1,0 +1,124 @@
+{
+  "questions": [
+    {
+      "id": 1,
+      "question": "JavaScript'te hangi anahtar kelime değişken tanımlamak için kullanılır?",
+      "options": [
+        "variable",
+        "var",
+        "define",
+        "set"
+      ],
+      "correctAnswer": 1,
+      "explanation": "JavaScript'te 'var' anahtar kelimesi değişken tanımlamak için kullanılır. Ayrıca 'let' ve 'const' da kullanılabilir."
+    },
+    {
+      "id": 2,
+      "question": "React'te component state'ini güncellemek için hangi hook kullanılır?",
+      "options": [
+        "useEffect",
+        "useState",
+        "useContext",
+        "useReducer"
+      ],
+      "correctAnswer": 1,
+      "explanation": "useState hook'u React functional component'lerde state yönetimi için kullanılır."
+    },
+    {
+      "id": 3,
+      "question": "CSS'te bir elementin arka plan rengini değiştirmek için hangi özellik kullanılır?",
+      "options": [
+        "color",
+        "background-color",
+        "bg-color",
+        "background"
+      ],
+      "correctAnswer": 1,
+      "explanation": "CSS'te background-color özelliği bir elementin arka plan rengini belirlemek için kullanılır."
+    },
+    {
+      "id": 4,
+      "question": "HTML'de bir bağlantı oluşturmak için hangi etiket kullanılır?",
+      "options": [
+        "<link>",
+        "<a>",
+        "<href>",
+        "<url>"
+      ],
+      "correctAnswer": 1,
+      "explanation": "<a> etiketi HTML'de hyperlink (bağlantı) oluşturmak için kullanılır."
+    },
+    {
+      "id": 5,
+      "question": "Next.js'te sayfa yönlendirmesi için hangi hook kullanılır?",
+      "options": [
+        "useNavigate",
+        "useRouter",
+        "useRoute",
+        "useHistory"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Next.js'te useRouter hook'u sayfa yönlendirmesi ve routing işlemleri için kullanılır."
+    },
+    {
+      "id": 6,
+      "question": "Tailwind CSS'te bir elementin genişliğini tam yapmak için hangi class kullanılır?",
+      "options": [
+        "w-100",
+        "w-full",
+        "width-full",
+        "w-max"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Tailwind CSS'te 'w-full' class'ı bir elementin genişliğini %100 yapmak için kullanılır."
+    },
+    {
+      "id": 7,
+      "question": "JavaScript'te bir dizinin uzunluğunu öğrenmek için hangi özellik kullanılır?",
+      "options": [
+        "size",
+        "length",
+        "count",
+        "total"
+      ],
+      "correctAnswer": 1,
+      "explanation": "JavaScript'te dizilerin 'length' özelliği dizideki eleman sayısını verir."
+    },
+    {
+      "id": 8,
+      "question": "React'te bir component'in yaşam döngüsünü yönetmek için hangi hook kullanılır?",
+      "options": [
+        "useState",
+        "useEffect",
+        "useCallback",
+        "useMemo"
+      ],
+      "correctAnswer": 1,
+      "explanation": "useEffect hook'u React'te component'in mount, update ve unmount durumlarını yönetmek için kullanılır."
+    },
+    {
+      "id": 9,
+      "question": "CSS'te flexbox kullanarak elemanları ortalamak için hangi özellik kullanılır?",
+      "options": [
+        "align-center",
+        "justify-content: center",
+        "text-align: center",
+        "center: true"
+      ],
+      "correctAnswer": 1,
+      "explanation": "CSS flexbox'ta 'justify-content: center' özelliği elemanları yatay olarak ortalamak için kullanılır."
+    },
+    {
+      "id": 10,
+      "question": "TypeScript'te bir değişkenin tipini belirtmek için hangi sembol kullanılır?",
+      "options": [
+        "->",
+        ":",
+        "=>",
+        "::"
+      ],
+      "correctAnswer": 1,
+      "explanation": "TypeScript'te ':' sembolü bir değişkenin tipini belirtmek için kullanılır. Örnek: let name: string = 'John';"
+    }
+  ]
+}
